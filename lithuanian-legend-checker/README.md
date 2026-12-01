@@ -1,0 +1,51 @@
+# Lithuanian legend checker
+
+A local adaptation of [ul-dhc/finnish-legend-card-checker](https://github.com/ul-dhc/finnish-legend-card-checker) for *Laumių dovanos* (Norbertas Vėlius, 1979), prepared for VERSE. It retains the Finnish tool's review layout, list/grid views, search, scan enlargement, progress, text-size controls and colour themes. Metadata is expanded into a prominent labelled grid above every text.
+
+Live location: https://dhc.lu.lv/verse-pilot/lithuanian-legend-checker/
+
+## Open and review
+
+Open `index.html` directly in a desktop browser. No installation, build, account, network or Google Sheet is required. Alternatively, run `python3 -m http.server 8791 --bind 127.0.0.1` in this folder and open `http://127.0.0.1:8791/`. Use the same browser and address when returning to saved reviews: browser storage belongs to that address. The `file:` and `http:` versions do not share storage.
+
+1. Enter a reviewer name.
+2. Compare the Lithuanian transcription with the adjacent scan crops. Click a scan to enlarge it, then use Zoom. Multi-page texts have one crop per page; full PDF links preserve context.
+3. Read the metadata grid and full source note. Open the metadata scan to verify place forms, names, dates and archive references.
+4. Check **Text review** and **Metadata review** separately. “Both checked” requires both to be checked. Either flag makes the record “Flagged”. A second click on an active check or flag resets that aspect to unreviewed.
+5. Put proposed corrections and unresolved questions in the notes. Source texts and metadata remain unchanged by review marks. Notes save while typing after a reviewer name is entered.
+6. Export reviews regularly. JSON can be imported on another browser/computer; CSV is for reading in a spreadsheet. Import previews the file and only merges newer fields/notes. Unrelated existing entries are retained.
+
+Reviews are stored only in this browser under a Lithuanian-library key, separate from the Finnish checker. They are not synchronised or sent to a server. Clearing browser data also clears local reviews. The export contains record IDs, reviewer names, statuses, notes and timestamps. Import requires collection ID `LT_LEGENDS` (or a legacy export for an available edition), schema version 1 and known record IDs. Browser-storage errors are shown explicitly; an export can preserve changes held in the open tab. If stored data is corrupt, it is retained rather than silently overwritten.
+
+A reviewer name is attribution within this local workflow, not authentication. With several tabs open, reload after another tab changes review data; a notice warns about such changes. For exchanging independent reviews, use JSON import/export. Conflicting fields use the newer timestamp, so keep computer clocks accurate.
+
+## Record numbering
+
+Records use **BOOKYEAR-NNN**, for example **LD1979-001** for *Laumių dovanos* (1979), unit 1. Each book starts at 001; numbering continues across its thematic sections. A different edition receives a different code. The number never changes when filtering, sorting or switching views. A book filter separates collections when more are added. The number is not printed in the book and is not an archival reference.
+
+Stable internal IDs such as `LD1979_0001` remain unchanged; archive references remain separate metadata. Search `LD1979-001` for a specific book/unit, or `001`, `1` or `#001` for that number across books. JSON and CSV include `record_number`; `sequence` retains the numeric order within the book. Review imports match stable internal IDs. New book records must supply a unique `edition_id`, unique stable IDs, sequence numbers and scan assets. The frontend derives book-filter options and displayed numbers from those records. The current preparation script imports the LD1979 source; it must be extended to ingest another book.
+
+Local review storage uses a library key. Older LD1979-only storage is read automatically as a fallback; subsequent saves use the new key. Legacy LD1979 review exports remain importable.
+
+All displayed and exported text uses en dashes (U+2013) in place of em dashes (U+2014). The source scans retain their original punctuation.
+
+## Dataset and limits
+
+- 456 published units in 14 thematic sections; 17 demonstration examples selectable in the sidebar.
+- Source PDF: 333 pages, including apparatus. 656 narrative page crops and 24 metadata pages are included.
+- Three narrative bodies were source-checked during preparation; this is shown separately from subsequent reviewer approvals. All reviewer marks begin unreviewed. Other bodies remain OCR drafts.
+- Printed line breaks are removed. Prose paragraph recovery and dehyphenation remain subject to review.
+- Historical place forms and inflected personal names are preserved. “Recording place” is distinct from narrative event location. “Not extracted / not stated” is not a claim that the information is absent from every part of the source.
+- Dates are candidates extracted from source notes. Narrator age and birth-year candidates are shown separately. Always consult the complete note, especially notes with more than one historical date.
+- Some units are general belief statements or mixed accounts. Unit IDs are dataset identifiers, not printed archival identifiers or confirmed legend types.
+- No English translation has been invented. The review interface is English; narrative and source-note text remain Lithuanian.
+
+The canonical JSON and CSV in `data/` preserve the initial dataset. `data/records.js` is the browser-ready derivative, including image links. `scripts/prepare_data.py` rebuilds assets from the adjacent VERSE dataset directory and its retained page images. It requires Python and Pillow. It is not needed to use the checker. Source preparation and review do not modify the Finnish repository or its Google Sheet.
+
+## Validation
+
+`tests/browser.cjs` uses Playwright and Chrome; set `PLAYWRIGHT_MODULE`, `CHROME_BIN` and optionally `CHECKER_URL` for another environment. It checks metadata, filters, separate text/metadata states, persistence across reloads, notes, JSON export/import, rejection of wrong-edition files, older/equal import handling, pagination, scans, colour themes, text enlargement, mobile layout and record deep links. Test reviews are kept in isolated temporary browser contexts.
+
+## Code and source rights
+
+Frontend adapted from the Finnish Legend Card Checker, MIT; see `LICENSE`. That code licence does **not** license the book scans or transcribed folklore texts. The source scan is publicly downloadable at https://tautosmenta.lt/wp-content/uploads/tautosaka/Vel_LD.pdf, but an open reuse licence has not been established. Published under the VERSE pilot as a research review tool; source rights remain separate from the MIT frontend licence. Review exports do not include full narrative texts.

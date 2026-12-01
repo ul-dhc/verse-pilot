@@ -382,3 +382,9 @@ html[data-theme] #configuration #clear-tools-filters:not(:disabled):is(:hover,:f
 .source-collection-link{margin:12px 0 18px;font-size:14px}.source-collection-link a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 
 .source-collection-link a{display:inline-flex;align-items:center;gap:.35em}.source-collection-link svg{flex:none}
+
+/* Standalone source-text review tool; pilot corpus and annotations stay separate. */
+header nav{flex-wrap:wrap;align-items:center}
+header nav .checker-link{display:inline-flex;align-items:center;padding:8px 13px;border:1px solid var(--ui-border-soft,var(--line));border-radius:5px;color:var(--text-primary,var(--ink));background:transparent;text-decoration:none;line-height:1.5}
+header nav .checker-link:hover{background:var(--bg-hover,#edf2f4)}
+header nav .checker-link:focus-visible{outline:3px solid #4d789c;outline-offset:3px}
