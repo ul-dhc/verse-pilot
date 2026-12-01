@@ -269,3 +269,18 @@ body{font-size:calc(16px * var(--font-scale))}button,input,select,textarea{font:
 .progress-bar{color:#dce7f3}.progress-bar #progressLabel,.progress-bar #saveIndicator{color:inherit}
 
 .verse-back{color:inherit;text-decoration:none}.verse-back:hover{text-decoration:underline}
+
+/* Lightweight password overlay: a glimpse of the workspace stays visible. */
+html.access-locked{overflow:hidden}
+.access-locked .checker-shell{filter:blur(6px);opacity:.72;pointer-events:none;user-select:none}
+.access-gate{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:24px;overflow:auto;background:rgba(16,35,57,.22)}
+.access-panel{width:min(420px,100%);margin:auto;padding:32px;background:var(--surface,#fff);color:var(--text-1,#17243a);border:1px solid var(--border,#d6dfeb);border-radius:16px;box-shadow:0 24px 90px rgba(7,24,45,.28)}
+.access-eyebrow{margin:0 0 12px;color:var(--text-3,#65738a);font-size:12px;font-weight:650;letter-spacing:.08em;text-transform:uppercase}
+.access-panel h2{margin:0 0 12px;font-size:26px;line-height:1.25;letter-spacing:-.02em}
+.access-panel #accessDescription{margin:0 0 25px;color:var(--text-3,#65738a);font-size:15px;line-height:1.6}
+.access-panel label{display:block;margin:0 0 8px;font-size:14px;font-weight:600}
+.access-panel input{display:block;width:100%;padding:12px;border:1px solid var(--border,#d6dfeb);border-radius:7px;background:var(--surface-2,#f4f7fb);color:var(--text-1,#17243a);font-size:17px}
+.access-panel button{display:block;width:100%;margin-top:20px;padding:12px 16px;border:0;border-radius:7px;background:#0a4d96;color:#fff;font-size:16px;font-weight:600}
+.access-panel button:hover{background:#083f7c}
+.access-error{color:var(--flag,#9e2335);font-size:14px;line-height:1.5;margin:12px 0 0}
+@media(max-width:480px){.access-gate{padding:18px}.access-panel{padding:26px 22px}.access-panel h2{font-size:23px}}

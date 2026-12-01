@@ -4,9 +4,13 @@ A local adaptation of [ul-dhc/finnish-legend-card-checker](https://github.com/ul
 
 Live location: https://dhc.lu.lv/verse-pilot/lithuanian-legend-checker/
 
+## Access screen
+
+The site opens behind a translucent password screen with a blurred preview of the workspace. The shared password is `laumes2027`. Access is remembered for the current browser-tab session. This is a client-side courtesy barrier, not server authentication; code, data files and scans remain publicly accessible.
+
 ## Open and review
 
-Open `index.html` directly in a desktop browser. No installation, build, account, network or Google Sheet is required. Alternatively, run `python3 -m http.server 8791 --bind 127.0.0.1` in this folder and open `http://127.0.0.1:8791/`. Use the same browser and address when returning to saved reviews: browser storage belongs to that address. The `file:` and `http:` versions do not share storage.
+Open `index.html` directly in a desktop browser. No installation, build, account, network or Google Sheet is required; the shared access password is required when opening a fresh tab. Alternatively, run `python3 -m http.server 8791 --bind 127.0.0.1` in this folder and open `http://127.0.0.1:8791/`. Use the same browser and address when returning to saved reviews: browser storage belongs to that address. The `file:` and `http:` versions do not share storage.
 
 1. Enter a reviewer name.
 2. Compare the Lithuanian transcription with the adjacent scan crops. Click a scan to enlarge it, then use Zoom. Multi-page texts have one crop per page; full PDF links preserve context.
