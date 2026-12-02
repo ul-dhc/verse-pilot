@@ -114,10 +114,11 @@
       },
       "scans": [
         {
-          "src": "images/manuscripts/LMDI6-image-016.jpg",
+          "src": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz0vTE1ESS9MTURJXzAwMDYvTE1ESV82LTE1LmpwZw==.jpg",
           "viewer_image_number": 16,
           "source_image_url": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz0vTE1ESS9MTURJXzAwMDYvTE1ESV82LTE1LmpwZw==.jpg",
-          "sha256": "5558c061c51521b970c309454da5c479756c5e11d47d28298bf6f64118b58d7c"
+          "sha256": "5558c061c51521b970c309454da5c479756c5e11d47d28298bf6f64118b58d7c",
+          "delivery": "embedded_from_original_archive"
         }
       ],
       "provenance": {
@@ -196,10 +197,11 @@
       },
       "scans": [
         {
-          "src": "images/manuscripts/LTR77-image-004.jpg",
+          "src": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MVFIvTFRSXzAwNzcvTFRSXzAwNzctMDQuanBn.jpg",
           "viewer_image_number": 4,
           "source_image_url": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MVFIvTFRSXzAwNzcvTFRSXzAwNzctMDQuanBn.jpg",
-          "sha256": "4b8d5f7d8568f05a7545ac50e0e25c510e92dab7b3e2d27880fb742971dc0a59"
+          "sha256": "4b8d5f7d8568f05a7545ac50e0e25c510e92dab7b3e2d27880fb742971dc0a59",
+          "delivery": "embedded_from_original_archive"
         }
       ],
       "provenance": {
@@ -280,10 +282,11 @@
       },
       "scans": [
         {
-          "src": "images/manuscripts/LMDI978-image-007.jpg",
+          "src": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0wNy5qcGc=.jpg",
           "viewer_image_number": 7,
           "source_image_url": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0wNy5qcGc=.jpg",
-          "sha256": "15a41891d86c69bf56eb2851f0c5b7f902d5083645115f99021e911ed5b1b0b5"
+          "sha256": "15a41891d86c69bf56eb2851f0c5b7f902d5083645115f99021e911ed5b1b0b5",
+          "delivery": "embedded_from_original_archive"
         }
       ],
       "provenance": {
@@ -363,16 +366,18 @@
       },
       "scans": [
         {
-          "src": "images/manuscripts/LMDI978-image-007.jpg",
+          "src": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0wNy5qcGc=.jpg",
           "viewer_image_number": 7,
           "source_image_url": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0wNy5qcGc=.jpg",
-          "sha256": "15a41891d86c69bf56eb2851f0c5b7f902d5083645115f99021e911ed5b1b0b5"
+          "sha256": "15a41891d86c69bf56eb2851f0c5b7f902d5083645115f99021e911ed5b1b0b5",
+          "delivery": "embedded_from_original_archive"
         },
         {
-          "src": "images/manuscripts/LMDI978-image-008.jpg",
+          "src": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0wOC5qcGc=.jpg",
           "viewer_image_number": 8,
           "source_image_url": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0wOC5qcGc=.jpg",
-          "sha256": "8f1402945221a2e5d3b983e914746666079c321ff7ddd692be1f95b0fb7f5dde"
+          "sha256": "8f1402945221a2e5d3b983e914746666079c321ff7ddd692be1f95b0fb7f5dde",
+          "delivery": "embedded_from_original_archive"
         }
       ],
       "provenance": {
@@ -459,16 +464,18 @@
       },
       "scans": [
         {
-          "src": "images/manuscripts/LMDI978-image-008.jpg",
+          "src": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0wOC5qcGc=.jpg",
           "viewer_image_number": 8,
           "source_image_url": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0wOC5qcGc=.jpg",
-          "sha256": "8f1402945221a2e5d3b983e914746666079c321ff7ddd692be1f95b0fb7f5dde"
+          "sha256": "8f1402945221a2e5d3b983e914746666079c321ff7ddd692be1f95b0fb7f5dde",
+          "delivery": "embedded_from_original_archive"
         },
         {
-          "src": "images/manuscripts/LMDI978-image-009.jpg",
+          "src": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0wOS5qcGc=.jpg",
           "viewer_image_number": 9,
           "source_image_url": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0wOS5qcGc=.jpg",
-          "sha256": "020398d08e8aa616e862a6a595f06a8aff0f6b5a14cf80a03457220a494c5997"
+          "sha256": "020398d08e8aa616e862a6a595f06a8aff0f6b5a14cf80a03457220a494c5997",
+          "delivery": "embedded_from_original_archive"
         }
       ],
       "provenance": {
@@ -552,22 +559,25 @@
       },
       "scans": [
         {
-          "src": "images/manuscripts/LMDI978-image-016.jpg",
+          "src": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0xNi5qcGc=.jpg",
           "viewer_image_number": 16,
           "source_image_url": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0xNi5qcGc=.jpg",
-          "sha256": "14d18142add2729cd395f9ab6c7114227bf4cdf4cab3988ef1dccee124f758c6"
+          "sha256": "14d18142add2729cd395f9ab6c7114227bf4cdf4cab3988ef1dccee124f758c6",
+          "delivery": "embedded_from_original_archive"
         },
         {
-          "src": "images/manuscripts/LMDI978-image-017.jpg",
+          "src": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0xNy5qcGc=.jpg",
           "viewer_image_number": 17,
           "source_image_url": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0xNy5qcGc=.jpg",
-          "sha256": "66a056b2c4a955004fce0fd5925109a0c38263bf31de551bcddb26c4ec373ca0"
+          "sha256": "66a056b2c4a955004fce0fd5925109a0c38263bf31de551bcddb26c4ec373ca0",
+          "delivery": "embedded_from_original_archive"
         },
         {
-          "src": "images/manuscripts/LMDI978-image-018.jpg",
+          "src": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0xOC5qcGc=.jpg",
           "viewer_image_number": 18,
           "source_image_url": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0xOC5qcGc=.jpg",
-          "sha256": "a6d33022df70b2ffb778f6675f1534f6a71c98e66cf68cfff19a6f7aa9fe0c91"
+          "sha256": "a6d33022df70b2ffb778f6675f1534f6a71c98e66cf68cfff19a6f7aa9fe0c91",
+          "delivery": "embedded_from_original_archive"
         }
       ],
       "provenance": {
@@ -653,22 +663,25 @@
       },
       "scans": [
         {
-          "src": "images/manuscripts/LMDI978-image-019.jpg",
+          "src": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0xOS5qcGc=.jpg",
           "viewer_image_number": 19,
           "source_image_url": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0xOS5qcGc=.jpg",
-          "sha256": "24e07fd89ac6c1a41ed90ca92b16a98b874fff5cc49f076e8d293b482ff2ff55"
+          "sha256": "24e07fd89ac6c1a41ed90ca92b16a98b874fff5cc49f076e8d293b482ff2ff55",
+          "delivery": "embedded_from_original_archive"
         },
         {
-          "src": "images/manuscripts/LMDI978-image-020.jpg",
+          "src": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0yMC5qcGc=.jpg",
           "viewer_image_number": 20,
           "source_image_url": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0yMC5qcGc=.jpg",
-          "sha256": "fcf4494fcfb54f58030719e70c0793185c254211fd88eb4b256060924244a97e"
+          "sha256": "fcf4494fcfb54f58030719e70c0793185c254211fd88eb4b256060924244a97e",
+          "delivery": "embedded_from_original_archive"
         },
         {
-          "src": "images/manuscripts/LMDI978-image-021.jpg",
+          "src": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0yMS5qcGc=.jpg",
           "viewer_image_number": 21,
           "source_image_url": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0yMS5qcGc=.jpg",
-          "sha256": "7f90096f2dadb7bb7b0bf1386a2d56ec1bc76e72de2a16b263fe587a736334ed"
+          "sha256": "7f90096f2dadb7bb7b0bf1386a2d56ec1bc76e72de2a16b263fe587a736334ed",
+          "delivery": "embedded_from_original_archive"
         }
       ],
       "provenance": {
@@ -749,16 +762,18 @@
       },
       "scans": [
         {
-          "src": "images/manuscripts/LMDI978-image-023.jpg",
+          "src": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0yMy5qcGc=.jpg",
           "viewer_image_number": 23,
           "source_image_url": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0yMy5qcGc=.jpg",
-          "sha256": "d4613880107bc45ac92cbd776e81d5081f7fc9c76c4143cb5586739eb74d053c"
+          "sha256": "d4613880107bc45ac92cbd776e81d5081f7fc9c76c4143cb5586739eb74d053c",
+          "delivery": "embedded_from_original_archive"
         },
         {
-          "src": "images/manuscripts/LMDI978-image-024.jpg",
+          "src": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0yNC5qcGc=.jpg",
           "viewer_image_number": 24,
           "source_image_url": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0yNC5qcGc=.jpg",
-          "sha256": "c9c15fe4ba3b0d8a710c74de95449a47534e3f01162975992fee2d8d26bfd612"
+          "sha256": "c9c15fe4ba3b0d8a710c74de95449a47534e3f01162975992fee2d8d26bfd612",
+          "delivery": "embedded_from_original_archive"
         }
       ],
       "provenance": {
@@ -838,16 +853,18 @@
       },
       "scans": [
         {
-          "src": "images/manuscripts/LMDI978-image-035.jpg",
+          "src": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0zNS5qcGc=.jpg",
           "viewer_image_number": 35,
           "source_image_url": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0zNS5qcGc=.jpg",
-          "sha256": "d18bd88bffd0ba0b0a88aed0c15e83a7d57b342de3f58866f9b1b62c469799f6"
+          "sha256": "d18bd88bffd0ba0b0a88aed0c15e83a7d57b342de3f58866f9b1b62c469799f6",
+          "delivery": "embedded_from_original_archive"
         },
         {
-          "src": "images/manuscripts/LMDI978-image-036.jpg",
+          "src": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0zNi5qcGc=.jpg",
           "viewer_image_number": 36,
           "source_image_url": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0zNi5qcGc=.jpg",
-          "sha256": "63cb4c04e256ed1282e171422fe35642655bd19bf4e72ff2704f5e7903110db5"
+          "sha256": "63cb4c04e256ed1282e171422fe35642655bd19bf4e72ff2704f5e7903110db5",
+          "delivery": "embedded_from_original_archive"
         }
       ],
       "provenance": {
@@ -929,22 +946,25 @@
       },
       "scans": [
         {
-          "src": "images/manuscripts/LMDI978-image-036.jpg",
+          "src": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0zNi5qcGc=.jpg",
           "viewer_image_number": 36,
           "source_image_url": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0zNi5qcGc=.jpg",
-          "sha256": "63cb4c04e256ed1282e171422fe35642655bd19bf4e72ff2704f5e7903110db5"
+          "sha256": "63cb4c04e256ed1282e171422fe35642655bd19bf4e72ff2704f5e7903110db5",
+          "delivery": "embedded_from_original_archive"
         },
         {
-          "src": "images/manuscripts/LMDI978-image-037.jpg",
+          "src": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0zNy5qcGc=.jpg",
           "viewer_image_number": 37,
           "source_image_url": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0zNy5qcGc=.jpg",
-          "sha256": "dab4140240934d03f5e3cf4a554f899d29c2f8208039afc76e2878290853d6ae"
+          "sha256": "dab4140240934d03f5e3cf4a554f899d29c2f8208039afc76e2878290853d6ae",
+          "delivery": "embedded_from_original_archive"
         },
         {
-          "src": "images/manuscripts/LMDI978-image-038.jpg",
+          "src": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0zOC5qcGc=.jpg",
           "viewer_image_number": 38,
           "source_image_url": "https://www.tautosakos-rankrastynas.lt/imgHashed/c2k9OTAwJmZhaWxhcz1MTURJL0xNRElfMDk3OC9MTURJXzk3OC0zOC5qcGc=.jpg",
-          "sha256": "ea422d316c478d8e022fd6c9bc44e04019103b1d249f63582f694718afdeaf0f"
+          "sha256": "ea422d316c478d8e022fd6c9bc44e04019103b1d249f63582f694718afdeaf0f",
+          "delivery": "embedded_from_original_archive"
         }
       ],
       "provenance": {

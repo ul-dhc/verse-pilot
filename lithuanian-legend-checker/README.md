@@ -10,7 +10,7 @@ The site opens behind a translucent password screen with a blurred preview of th
 
 ## Open and review
 
-Open `index.html` directly in a desktop browser. No installation, build, account, network or Google Sheet is required; the shared access password is required when opening a fresh tab. Alternatively, run `python3 -m http.server 8791 --bind 127.0.0.1` in this folder and open `http://127.0.0.1:8791/`. Use the same browser and address when returning to saved reviews: browser storage belongs to that address. The `file:` and `http:` versions do not share storage.
+Open `index.html` directly in a desktop browser. No installation, build, account or Google Sheet is required. Manuscript images are embedded from the original archive and require an internet connection; the shared access password is required when opening a fresh tab. Alternatively, run `python3 -m http.server 8791 --bind 127.0.0.1` in this folder and open `http://127.0.0.1:8791/`. Use the same browser and address when returning to saved reviews: browser storage belongs to that address. The `file:` and `http:` versions do not share storage.
 
 1. Enter a reviewer name.
 2. Compare the Lithuanian transcription with the adjacent scan crops. Click a scan to enlarge it, then use Zoom. Multi-page texts have one crop per page; full PDF links preserve context.
@@ -43,7 +43,7 @@ These are **provisional reading transcriptions**, not diplomatic transcriptions 
 
 The collection locality/date is not silently assigned as an exact item/event locality/date. LTR 77’s 1930 inventory date is not a recording year. Kazys Triukas is the catalogue’s source person and signs as a school pupil; an unverified oral narrator/recorder role has not been invented. Stasė Arštikytė’s attribution to other units is not transferred to item 2.
 
-`data/manuscripts.json` and `data/manuscripts.js` contain the ten new records. `data/dataset-combined.json` and `.csv` combine all 466 source records; the original `dataset-initial` files and all 456 IDs/texts/metadata are preserved. Public manuscript images are retained with their source URLs and SHA-256 values. `scripts/add_manuscripts.py` rebuilds the derivative from the retained research selection folder. It does not claim that all 466 units are distinct narratives; overlaps have not been comprehensively screened.
+`data/manuscripts.json` and `data/manuscripts.js` contain the ten new records. `data/dataset-combined.json` and `.csv` combine all 466 source records; the original `dataset-initial` files and all 456 IDs/texts/metadata are preserved. Manuscript images are embedded directly from the original archive server; image copies are not served from this site. Source URLs and SHA-256 values link the readings to the inspected scans. The archive must be available to load the images. Local research evidence is retained outside the website checkout. `scripts/add_manuscripts.py` rebuilds the derivative from the retained research selection folder. It does not claim that all 466 units are distinct narratives; overlaps have not been comprehensively screened.
 
 ## Dataset and limits
 
