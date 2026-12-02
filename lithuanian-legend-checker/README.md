@@ -1,6 +1,6 @@
 # Lithuanian legend checker
 
-A local adaptation of [ul-dhc/finnish-legend-card-checker](https://github.com/ul-dhc/finnish-legend-card-checker) for *Laumių dovanos* (Norbertas Vėlius, 1979), prepared for VERSE. It retains the Finnish tool's review layout, list/grid views, search, scan enlargement, progress, text-size controls and colour themes. Metadata is expanded into a prominent labelled grid above every text.
+A local adaptation of [ul-dhc/finnish-legend-card-checker](https://github.com/ul-dhc/finnish-legend-card-checker) for *Laumių dovanos* (Norbertas Vėlius, 1979) and a ten-item manuscript selection, prepared for VERSE. It retains the Finnish tool's review layout, list/grid views, search, scan enlargement, progress, text-size controls and colour themes. Metadata is expanded into a prominent labelled grid above every text.
 
 Live location: https://dhc.lu.lv/verse-pilot/lithuanian-legend-checker/
 
@@ -25,7 +25,7 @@ A reviewer name is attribution within this local workflow, not authentication. W
 
 ## Record numbering
 
-Records use **BOOKYEAR-NNN**, for example **LD1979-001** for *Laumių dovanos* (1979), unit 1. Each book starts at 001; numbering continues across its thematic sections. A different edition receives a different code. The number never changes when filtering, sorting or switching views. A book filter separates collections when more are added. The number is not printed in the book and is not an archival reference.
+Published records use **BOOKYEAR-NNN**, for example **LD1979-001** for *Laumių dovanos* (1979), unit 1. Each published book starts at 001; numbering continues across its thematic sections. Manuscripts use their archival collection code and original archive item number, e.g. LMDI978-016; gaps reflect selection, not missing transcription segments. A different edition receives a different code. The number never changes when filtering, sorting or switching views. A book filter separates collections when more are added. The number is not printed in the book and is not an archival reference.
 
 Stable internal IDs such as `LD1979_0001` remain unchanged; archive references remain separate metadata. Search `LD1979-001` for a specific book/unit, or `001`, `1` or `#001` for that number across books. JSON and CSV include `record_number`; `sequence` retains the numeric order within the book. Review imports match stable internal IDs. New book records must supply a unique `edition_id`, unique stable IDs, sequence numbers and scan assets. The frontend derives book-filter options and displayed numbers from those records. The current preparation script imports the LD1979 source; it must be extended to ingest another book.
 
@@ -33,9 +33,21 @@ Local review storage uses a library key. Older LD1979-only storage is read autom
 
 All displayed and exported text uses en dashes (U+2013) in place of em dashes (U+2014). The source scans retain their original punctuation.
 
+## Sources guide and manuscripts
+
+The **Sources** button opens a guide with full citations, the meanings of LLTI, LMD and LTR, reference examples, and the difference between archive items, digital image numbers and printed/PDF pages. Each record also has **About this source**. Archive abbreviations follow the [LLTI fonds guide](https://archyvas.llti.lt/lt/straipsniai/fondai).
+
+The manuscript selection is LMD I 6(13), LTR 77(2), and LMD I 978(2, 3, 4, 6, 7, 11, 16, 17). Original archive item numbers are retained in the display codes, e.g. LMDI978-016; these need not equal the section-internal handwritten numbering. Each record documents story boundaries, source images, a catalogue link, collection/date scope, reading policy and words to check.
+
+These are **provisional reading transcriptions**, not diplomatic transcriptions or Lithuanian-specialist-approved text. Historical graphemes and stress notation have been simplified; dialect forms and some difficult readings require correction. Brackets and individual reading notes make uncertainty visible. Editorial titles are identified explicitly. Existing review marks remain independent and begin unreviewed for new records.
+
+The collection locality/date is not silently assigned as an exact item/event locality/date. LTR 77’s 1930 inventory date is not a recording year. Kazys Triukas is the catalogue’s source person and signs as a school pupil; an unverified oral narrator/recorder role has not been invented. Stasė Arštikytė’s attribution to other units is not transferred to item 2.
+
+`data/manuscripts.json` and `data/manuscripts.js` contain the ten new records. `data/dataset-combined.json` and `.csv` combine all 466 source records; the original `dataset-initial` files and all 456 IDs/texts/metadata are preserved. Public manuscript images are retained with their source URLs and SHA-256 values. `scripts/add_manuscripts.py` rebuilds the derivative from the retained research selection folder. It does not claim that all 466 units are distinct narratives; overlaps have not been comprehensively screened.
+
 ## Dataset and limits
 
-- 456 published units in 14 thematic sections; 17 demonstration examples selectable in the sidebar.
+- 466 source records: 456 published units in 14 thematic sections and 10 manuscript witnesses from three archival collections. The 17-example published demonstration remains selectable. Source types and collections have separate filters.
 - Source PDF: 333 pages, including apparatus. 656 narrative page crops and 24 metadata pages are included.
 - Three narrative bodies were source-checked during preparation; this is shown separately from subsequent reviewer approvals. All reviewer marks begin unreviewed. Other bodies remain OCR drafts.
 - Printed line breaks are removed. Prose paragraph recovery and dehyphenation remain subject to review.
