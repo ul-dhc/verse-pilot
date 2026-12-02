@@ -22,13 +22,7 @@ for a in raw['records']:
 assert len(out)==10 and len({a['id'] for a in out})==10
 payload={'schema_version':'0.3','created':'2026-12-02','status':'manuscript_reading_drafts','selection':'10 complete narrative witnesses from three archival collections. Not a representative sample or a deduplicated count of distinct traditions.','sources':sources,'records':out}
 (R/'data/manuscripts.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2));(R/'data/manuscripts.js').write_text('window.LT_MANUSCRIPTS = '+json.dumps(payload,ensure_ascii=False)+';\n')
-book=json.loads((R/'data/dataset-initial.json').read_text());combined=dict(book);combined.update(schema_version='0.3',dataset_status='initial_research_dataset_with_manuscript_reading_drafts',records=[dict(a,source_type='published') for a in book['records']]+out)
-(R/'data/dataset-combined.json').write_text(json.dumps(combined,ensure_ascii=False,indent=2))
-cols=['record_number','id','source_type','edition_id','sequence','title_lt','section_lt','text_lt','recording_place','narrator','collector','recording_year_candidates','collection_year','date_scope','place_scope','archive_reference','source_url','pdf_pages','manuscript_images','transcription_status','uncertain_readings','metadata_note']
-with (R/'data/dataset-combined.csv').open('w',encoding='utf-8-sig',newline='') as f:
- w=csv.DictWriter(f,fieldnames=cols);w.writeheader()
- for a in combined['records']:
-  m=a['metadata'];r={k:a.get(k) for k in cols};r.update(recording_place=m.get('recording_place_as_printed_ocr'),narrator=m.get('narrator_clause_as_printed_ocr'),collector=m.get('collector_clause_as_printed_ocr'),recording_year_candidates=m.get('recording_year_candidates'),collection_year=m.get('collection_year'),date_scope=m.get('date_scope'),place_scope=m.get('place_scope'),archive_reference=m.get('archive_reference_as_printed_ocr'),transcription_status=a['quality']['status'],uncertain_readings=a.get('transcription_notes',{}).get('uncertain_readings',[]),metadata_note=m['metadata_note']);w.writerow({k:json.dumps(v,ensure_ascii=False) if isinstance(v,(list,dict)) else v for k,v in r.items()})
-assert len(combined['records'])==466 and len({a['id'] for a in combined['records']})==466
+import runpy
+runpy.run_path(str(R/'scripts/combine_datasets.py'),run_name='__main__')
 assert all(chr(8212) not in a['text_lt'] for a in out)
-print('Prepared 10 manuscript records;',len(set(im['src'] for a in out for im in a['scans'])),'original scan URLs; 466 combined records.')
+print('Prepared 10 manuscript records with original archive image URLs.')

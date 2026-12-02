@@ -43,12 +43,12 @@ These are **provisional reading transcriptions**, not diplomatic transcriptions 
 
 The collection locality/date is not silently assigned as an exact item/event locality/date. LTR 77’s 1930 inventory date is not a recording year. Kazys Triukas is the catalogue’s source person and signs as a school pupil; an unverified oral narrator/recorder role has not been invented. Stasė Arštikytė’s attribution to other units is not transferred to item 2.
 
-`data/manuscripts.json` and `data/manuscripts.js` contain the ten new records. `data/dataset-combined.json` and `.csv` combine all 466 source records; the original `dataset-initial` files and all 456 IDs/texts/metadata are preserved. Manuscript images are embedded directly from the original archive server; image copies are not served from this site. Source URLs and SHA-256 values link the readings to the inspected scans. The archive must be available to load the images. Local research evidence is retained outside the website checkout. `scripts/add_manuscripts.py` rebuilds the derivative from the retained research selection folder. It does not claim that all 466 units are distinct narratives; overlaps have not been comprehensively screened.
+`data/manuscripts.json` and `data/manuscripts.js` contain the ten new records. `data/dataset-combined.json` and `.csv` combine all 516 source records; the original `dataset-initial` files and all 456 IDs/texts/metadata are preserved. Manuscript images are embedded directly from the original archive server; image copies are not served from this site. Source URLs and SHA-256 values link the readings to the inspected scans. The archive must be available to load the images. Local research evidence is retained outside the website checkout. `scripts/add_manuscripts.py` rebuilds the derivative from the retained research selection folder. It does not claim that all 516 units are distinct narratives; overlaps have not been comprehensively screened.
 
 ## Dataset and limits
 
-- 466 source records: 456 published units in 14 thematic sections and 10 manuscript witnesses from three archival collections. The 17-example published demonstration remains selectable. Source types and collections have separate filters.
-- Source PDF: 333 pages, including apparatus. 656 narrative page crops and 24 metadata pages are included.
+- 516 source records: 456 LD1979 units, 50 SLSP1985 units and 10 manuscript witnesses from three archival collections. The 17-example published demonstration remains selectable. Source types and collections have separate filters.
+- The LD1979 PDF has 333 pages, including apparatus. Its 656 narrative crops and 24 metadata pages are retained. The SLSP1985 source PDF is linked at its original host; selected body crops and metadata scans are included here.
 - Three narrative bodies were source-checked during preparation; this is shown separately from subsequent reviewer approvals. All reviewer marks begin unreviewed. Other bodies remain OCR drafts.
 - Printed line breaks are removed. Prose paragraph recovery and dehyphenation remain subject to review.
 - Historical place forms and inflected personal names are preserved. “Recording place” is distinct from narrative event location. “Not extracted / not stated” is not a claim that the information is absent from every part of the source.
@@ -65,3 +65,13 @@ The canonical JSON and CSV in `data/` preserve the initial dataset. `data/record
 ## Code and source rights
 
 Frontend adapted from the Finnish Legend Card Checker, MIT; see `LICENSE`. That code licence does **not** license the book scans or transcribed folklore texts. The source scan is publicly downloadable at https://tautosmenta.lt/wp-content/uploads/tautosaka/Vel_LD.pdf, but an open reuse licence has not been established. Published under the VERSE pilot as a research review tool; source rights remain separate from the MIT frontend licence. Review exports do not include full narrative texts.
+
+## Šiaurės Lietuvos sakmės ir pasakos (1985)
+
+`data/slsp1985.json`, `.js` and `.csv` contain the 50 units indexed as mythological legends on printed pp. 355–356. Etiological legends are excluded. `SLSP1985-003` is original book item 3; numbering gaps are intentional. Open `?source=SLSP1985` to show the selection directly.
+
+Texts are OCR drafts, with physical line wraps removed. Existing source text was compared with independent Lithuanian tessdata_best OCR at 300 dpi on 71 body/apparatus pages. OCR agreement is not a human-verified accuracy score. Full source notes, collection context, archival and catalogue references, and original PDF page links are included. Collection compilation years are displayed separately from item recording years; narrator residence is not assumed to be the recording place or event location.
+
+Eight records link reciprocally to the LMD I 978 manuscript selection. Both witnesses remain available for comparison. The printed F 2 – 400 / F 2 – 440 discrepancy in notes 99–100 is retained and flagged. Some selected units are belief accounts or narrative fragments; selection from the genre index does not establish that all 50 are complete encounter narratives.
+
+The canonical preparation folder is `research/data-access/slsp1985-dataset-2026-12-02` in the parent VERSE workspace; its README documents selection, source hash, OCR and reading limits. `scripts/combine_datasets.py` rebuilds all-source exports from the three canonical datasets without changing their IDs or text; `scripts/add_manuscripts.py` invokes it after rebuilding manuscript derivatives. `tests/slsp1985.cjs` checks the selection, excluded genre units, source images, source-page links, manuscript counterparts, metadata date scope, reviews and responsive layout.
