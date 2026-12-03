@@ -20,7 +20,8 @@
     "ocr": "Existing PDF text plus independent Tesseract.js 6.0.1, lit tessdata_best, 300 dpi, PSM 3.",
     "paragraphs": "Physical line wraps and divided words joined heuristically; paragraphs and spelling require review.",
     "metadata": "Full printed notes retained. Collection dates, narrator residence and recording places kept distinct.",
-    "overlap": "Eight manuscript counterparts identified by archival signature; additional exact-reference overlaps linked where found. Counts describe source witnesses, not distinct traditions."
+    "overlap": "Eight manuscript counterparts identified by archival signature; additional exact-reference overlaps linked where found. Counts describe source witnesses, not distinct traditions.",
+    "source_note_titles": "Source-note letter spacing normalized; OCR title differences visually checked against printed notes on 2026-12-03. Nine LD1979 card-heading OCR errors were also verified in the narrative scans. Remaining note wording is not fully proofread. Original OCR is retained in metadata_note_ocr_original where changed."
   },
   "records": [
     {
@@ -91,7 +92,8 @@
         ],
         "earlier_publications_as_printed_ocr": [
           "[BLLS 655]"
-        ]
+        ],
+        "source_note_title_lt": "[Velniukai iš Putkos]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -203,7 +205,8 @@
         "type_references_as_printed_ocr": [
           "LPK 3338, plg"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Ripkos mušėjas]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -326,7 +329,8 @@
         ],
         "earlier_publications_as_printed_ocr": [
           "[TD VI p. 106]"
-        ]
+        ],
+        "source_note_title_lt": "[Švieti, klopca]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -441,7 +445,8 @@
           "LPK 3420, plg",
           "Sim B 51"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Pusponis pas beržą]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -584,7 +589,8 @@
         ],
         "earlier_publications_as_printed_ocr": [
           "[BLLS 447]"
-        ]
+        ],
+        "source_note_title_lt": "[Pasikorėlės vestuvės]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -727,7 +733,8 @@
         ],
         "earlier_publications_as_printed_ocr": [
           "[BUL 77]"
-        ]
+        ],
+        "source_note_title_lt": "[Iškasti piningai]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -846,7 +853,8 @@
         ],
         "earlier_publications_as_printed_ocr": [
           "[BUL 76]"
-        ]
+        ],
+        "source_note_title_lt": "[Šuva prie piningų]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -933,7 +941,7 @@
       "metadata": {
         "id": "SLSP1985_0008",
         "sequence": 8,
-        "metadata_note": "B. [Nelaimingi piningai]. LPK 3642, Sim P 571.–LMD I 978(8).\n\nVisoje Lietuvoje populiarūs tikėjimai.",
+        "metadata_note": "8. [Nelaimingi piningai]. LPK 3642, Sim P 571.–LMD I 978(8).\n\nVisoje Lietuvoje populiarūs tikėjimai.",
         "metadata_pdf_pages": [
           340
         ],
@@ -971,7 +979,9 @@
         "type_references_as_printed_ocr": [
           "LPK 3642, Sim P 571"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "metadata_note_ocr_original": "B. [Nelaimingi piningai]. LPK 3642, Sim P 571.–LMD I 978(8).\n\nVisoje Lietuvoje populiarūs tikėjimai.",
+        "source_note_title_lt": "[Nelaimingi piningai]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -1083,7 +1093,8 @@
         "type_references_as_printed_ocr": [
           "LPK 3642"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Neiškasti piningai]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -1196,7 +1207,8 @@
         "type_references_as_printed_ocr": [
           "LPK 3468, 3476, Sim H 11"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Aitvarų tarnyba]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -1308,7 +1320,8 @@
         "type_references_as_printed_ocr": [
           "LPK 3468"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Išnešti eglišakiai]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -1437,7 +1450,8 @@
           "LPK 3464, plg",
           "Sim N L"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Senas pantis]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -1574,7 +1588,8 @@
           "LPK 3478J, plg",
           "Sim Lf 71"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Užmuštas aitvaras]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -1688,7 +1703,8 @@
         "type_references_as_printed_ocr": [
           "LPK 3680, Sim D 1021"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Vilkačiai]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -1812,7 +1828,8 @@
         "type_references_as_printed_ocr": [
           "LPK 3680"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Kaip nušauti vilktaką]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -1931,7 +1948,8 @@
           "Krz 4005, plg",
           "Sim X) 1021"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Apdaužytas vilktakas]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -2058,7 +2076,8 @@
         ],
         "earlier_publications_as_printed_ocr": [
           "[BLLS 617]"
-        ]
+        ],
+        "source_note_title_lt": "[Vilktako pamokymas]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -2170,7 +2189,8 @@
         "validation": "Automatically extracted from the printed apparatus with collection-context review; Lithuanian specialist review and proper-name proofreading pending.",
         "extraction_corrections": [],
         "type_references_as_printed_ocr": [],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Vilktako protas]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -2283,7 +2303,8 @@
         "type_references_as_printed_ocr": [
           "LPK 3651 J, CLr 3045, Krz 3045, plg"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Brolaitis ir raganos]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -2397,7 +2418,8 @@
           "LPK 3657, plg",
           "Krz 4010, plg"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Sužalota ragana]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -2511,7 +2533,8 @@
         "type_references_as_printed_ocr": [
           "LPK 3654"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Įkirstas kirvis]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -2624,7 +2647,8 @@
         "type_references_as_printed_ocr": [
           "LPK 3672, Krz 4005, Sim D 1011"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Vilkai baltom pakaklėm]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -2716,7 +2740,7 @@
       "metadata": {
         "id": "SLSP1985_0030",
         "sequence": 30,
-        "metadata_note": "'30. [Velnias ui berną]. LPK 3290, AT 810A.–P. Jonas Žūtis. LMD I 1063 (941)=LTR 1208B(1204).\n\nTradicinis labai populiarios sakmės variantas. Dievo praamžio vaizdinys Į sakmę tikriausiai pateko iš rašytinės literatūros.",
+        "metadata_note": "30. [Velnias už berną]. LPK 3290, AT 810A.–P. Jonas Žūtis. LMD I 1063 (941)=LTR 1208B(1204).\n\nTradicinis labai populiarios sakmės variantas. Dievo praamžio vaizdinys Į sakmę tikriausiai pateko iš rašytinės literatūros.",
         "metadata_pdf_pages": [
           342
         ],
@@ -2755,7 +2779,9 @@
         "type_references_as_printed_ocr": [
           "LPK 3290, AT 810A"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "metadata_note_ocr_original": "'30. [Velnias ui berną]. LPK 3290, AT 810A.–P. Jonas Žūtis. LMD I 1063 (941)=LTR 1208B(1204).\n\nTradicinis labai populiarios sakmės variantas. Dievo praamžio vaizdinys Į sakmę tikriausiai pateko iš rašytinės literatūros.",
+        "source_note_title_lt": "[Velnias už berną]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -2852,7 +2878,7 @@
       "metadata": {
         "id": "SLSP1985_0032",
         "sequence": 32,
-        "metadata_note": "32. [Žaltys ant kaklo].. LPK 3375, Sim P 31.–P. Prancė Rimdžius. LMD ž 1063(948)=LTR 1208B(12li).\n\nTradicinis populiarios sakmės variantas.",
+        "metadata_note": "32. [Žaltys ant kaklo]. LPK 3375, Sim P 31.–P. Prancė Rimdžius. LMD ž 1063(948)=LTR 1208B(12li).\n\nTradicinis populiarios sakmės variantas.",
         "metadata_pdf_pages": [
           342
         ],
@@ -2891,7 +2917,9 @@
         "type_references_as_printed_ocr": [
           "LPK 3375, Sim P 31"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "metadata_note_ocr_original": "32. [Žaltys ant kaklo].. LPK 3375, Sim P 31.–P. Prancė Rimdžius. LMD ž 1063(948)=LTR 1208B(12li).\n\nTradicinis populiarios sakmės variantas.",
+        "source_note_title_lt": "[Žaltys ant kaklo]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -2972,7 +3000,7 @@
       "metadata": {
         "id": "SLSP1985_0039",
         "sequence": 39,
-        "metadata_note": "39. [Motinos ir devynių valkų galvos].. LPK 3612, Sim P 411.– P. Ona Krasauskienė. LMD I 1063(990) =LTR 1208B(1253).\n\nSavitas labai populiarios sakmės variantas, išsiskiriantis tuo, kad jame reikalaujama ne šiaip galvų, o motinos ir vaikų.",
+        "metadata_note": "39. [Motinos ir devynių vaikų galvos]. LPK 3612, Sim P 411.– P. Ona Krasauskienė. LMD I 1063(990) =LTR 1208B(1253).\n\nSavitas labai populiarios sakmės variantas, išsiskiriantis tuo, kad jame reikalaujama ne šiaip galvų, o motinos ir vaikų.",
         "metadata_pdf_pages": [
           342
         ],
@@ -3011,7 +3039,9 @@
         "type_references_as_printed_ocr": [
           "LPK 3612, Sim P 411"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "metadata_note_ocr_original": "39. [Motinos ir devynių valkų galvos].. LPK 3612, Sim P 411.– P. Ona Krasauskienė. LMD I 1063(990) =LTR 1208B(1253).\n\nSavitas labai populiarios sakmės variantas, išsiskiriantis tuo, kad jame reikalaujama ne šiaip galvų, o motinos ir vaikų.",
+        "source_note_title_lt": "[Motinos ir devynių vaikų galvos]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -3101,7 +3131,7 @@
       "metadata": {
         "id": "SLSP1985_0049",
         "sequence": 49,
-        "metadata_note": "49. [Šunim paverstas vyras].. AT 449.– P. Antanas Rimeika. LMD I 1063 <1008) =LTR 1208B(1272) [BLMS 128].\n\nSavitas baltuose ir slavuose labiausiai paplitusios pasakos variantas.",
+        "metadata_note": "49. [Šunim paverstas vyras]. AT 449.– P. Antanas Rimeika. LMD I 1063 <1008) =LTR 1208B(1272) [BLMS 128].\n\nSavitas baltuose ir slavuose labiausiai paplitusios pasakos variantas.",
         "metadata_pdf_pages": [
           343
         ],
@@ -3144,7 +3174,9 @@
         ],
         "earlier_publications_as_printed_ocr": [
           "[BLMS 128]"
-        ]
+        ],
+        "metadata_note_ocr_original": "49. [Šunim paverstas vyras].. AT 449.– P. Antanas Rimeika. LMD I 1063 <1008) =LTR 1208B(1272) [BLMS 128].\n\nSavitas baltuose ir slavuose labiausiai paplitusios pasakos variantas.",
+        "source_note_title_lt": "[Šunim paverstas vyras]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -3280,7 +3312,8 @@
         ],
         "earlier_publications_as_printed_ocr": [
           "[TD VI p. 66]"
-        ]
+        ],
+        "source_note_title_lt": "[Studentas, velnias ir perkūnas]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -3395,7 +3428,8 @@
         "type_references_as_printed_ocr": [
           "LPK 3632, 3642)"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Apie piningų degimą]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -3524,7 +3558,8 @@
           "LPK 3642, plg",
           "Chr 6010, Krz 6010, Sim P 321"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Aukso skrynė]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -3689,7 +3724,8 @@
           "LPK 3656 (plg",
           "LPK *369)"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "Pasaka iš kuršiško gyvenimo"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -3798,7 +3834,7 @@
       "metadata": {
         "id": "SLSP1985_0075",
         "sequence": 75,
-        "metadata_note": "75. [Žvakelės kerštas). LPK 3538. – P. P. Rubašienė iš Dvelaičių k., Joniškio prp. LMD I 318(9).\n\nUžrašytojo pastaba kūrinio pradžioje: Atsitikimas kažin keiintuose metuose, tik dar neseniai/ o pabaigoje: (kas žino, ar tiesa) tas atsitiko Kriukų parapi/o kiaulių apskričio.\n\nTradicinis mitologinės sakmės variantas,\n\nž v a k e 1 a – atmosferas.",
+        "metadata_note": "75. [Žvakelės kerštas]. LPK 3538. – P. P. Rubašienė iš Dvelaičių k., Joniškio prp. LMD I 318(9).\n\nUžrašytojo pastaba kūrinio pradžioje: Atsitikimas kažin keiintuose metuose, tik dar neseniai/ o pabaigoje: (kas žino, ar tiesa) tas atsitiko Kriukų parapi/o kiaulių apskričio.\n\nTradicinis mitologinės sakmės variantas,\n\nž v a k e 1 a – atmosferas.",
         "metadata_pdf_pages": [
           346
         ],
@@ -3838,7 +3874,9 @@
         "type_references_as_printed_ocr": [
           "LPK 3538"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "metadata_note_ocr_original": "75. [Žvakelės kerštas). LPK 3538. – P. P. Rubašienė iš Dvelaičių k., Joniškio prp. LMD I 318(9).\n\nUžrašytojo pastaba kūrinio pradžioje: Atsitikimas kažin keiintuose metuose, tik dar neseniai/ o pabaigoje: (kas žino, ar tiesa) tas atsitiko Kriukų parapi/o kiaulių apskričio.\n\nTradicinis mitologinės sakmės variantas,\n\nž v a k e 1 a – atmosferas.",
+        "source_note_title_lt": "[Žvakelės kerštas]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -3921,7 +3959,7 @@
       "metadata": {
         "id": "SLSP1985_0079",
         "sequence": 79,
-        "metadata_note": "79. [Kareivio Brijausštuka). LPK 3670.–LMD I 318(13), pabaiga –LKLIR T 2–434.\n\nOriginali sakmė apie garsų burtininką kareivį; daugiau užfiksuotų variantų -nerasta.\n\np o 2 5–3 0 metų – musent Rosi)o).\n\na d y n ą – valandų,\n\nk n i k i ų – štukų.",
+        "metadata_note": "79. [Kareivio Brijaus štuka]. LPK 3670.–LMD I 318(13), pabaiga –LKLIR T 2–434.\n\nOriginali sakmė apie garsų burtininką kareivį; daugiau užfiksuotų variantų -nerasta.\n\np o 2 5–3 0 metų – musent Rosi)o).\n\na d y n ą – valandų,\n\nk n i k i ų – štukų.",
         "metadata_pdf_pages": [
           346
         ],
@@ -3961,7 +3999,9 @@
         "type_references_as_printed_ocr": [
           "LPK 3670"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "metadata_note_ocr_original": "79. [Kareivio Brijausštuka). LPK 3670.–LMD I 318(13), pabaiga –LKLIR T 2–434.\n\nOriginali sakmė apie garsų burtininką kareivį; daugiau užfiksuotų variantų -nerasta.\n\np o 2 5–3 0 metų – musent Rosi)o).\n\na d y n ą – valandų,\n\nk n i k i ų – štukų.",
+        "source_note_title_lt": "[Kareivio Brijaus štuka]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -4094,7 +4134,8 @@
         ],
         "earlier_publications_as_printed_ocr": [
           "[BsLPY 11 44]"
-        ]
+        ],
+        "source_note_title_lt": "[Vaikinas erzina laumes]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -4224,7 +4265,8 @@
         ],
         "earlier_publications_as_printed_ocr": [
           "[BsLPY II 44]"
-        ]
+        ],
+        "source_note_title_lt": "[Sugauta laumė]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -4343,7 +4385,8 @@
         ],
         "earlier_publications_as_printed_ocr": [
           "[BsLPY II 44]"
-        ]
+        ],
+        "source_note_title_lt": "[Laumės verpia našlaitei]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -4472,7 +4515,8 @@
           "LPK 3644, plg",
           "Krz 3100, Sim D 116, P 61"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Paparties žiedas]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -4598,7 +4642,8 @@
           "LPK 3644, plg",
           "Krz 3100, Sim D 116, P 61"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Laimės ieškotojai]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -4722,7 +4767,8 @@
         ],
         "earlier_publications_as_printed_ocr": [
           "[BsV p. 352–353]"
-        ]
+        ],
+        "source_note_title_lt": "[Vokietukas ant pirties]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -4852,7 +4898,8 @@
           "LPK 3477, plg",
           "Sim H 191, H 62"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Supykinti aitvarai]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -4977,7 +5024,8 @@
         ],
         "earlier_publications_as_printed_ocr": [
           "[BsLPY II 44]"
-        ]
+        ],
+        "source_note_title_lt": "[Laumės ir kūdikis]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -5106,7 +5154,8 @@
         "type_references_as_printed_ocr": [],
         "earlier_publications_as_printed_ocr": [
           "[BsV p. 366]"
-        ]
+        ],
+        "source_note_title_lt": "[Siuvėjas ir giltinė]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -5221,7 +5270,8 @@
         "earlier_publications_as_printed_ocr": [],
         "issues": [
           "printed_archive_reference_discrepancy_400_440"
-        ]
+        ],
+        "source_note_title_lt": "Laumės rykštė"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -5338,7 +5388,8 @@
         "earlier_publications_as_printed_ocr": [],
         "issues": [
           "printed_archive_reference_discrepancy_400_440"
-        ]
+        ],
+        "source_note_title_lt": "[Skrendantis aitvaras]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -5427,7 +5478,7 @@
       "metadata": {
         "id": "SLSP1985_0112",
         "sequence": 112,
-        "metadata_note": "112. Kaip Žagarės Naujosios klebonas Lemeževyčla išgelbėjo macytajį nog velnio. LPK 3350.–LMD I 888(6) [BLLS 678]. Užrašytojo pastaba prieš kūrinį: Tikras atsitikimas iš praėjusio šimtmečio. O po kūrinio: Tas atsitikimas, sako, buvęs aptaršytas iatviškuos iaikraščiuos 1649.\n\nk u n i n g ą – macytajj.\n\nE1 k i š k i ų – išn. Eikiškiai vadinas dvaras, ten pirmiau ir dabar gyvena macytajis.\n\nJ u r y – tuo vardu ponas.\n\n1 i e c s tu – nu, Jurgi, dėk tu.",
+        "metadata_note": "112. Kaip Žagarės Naujosios klebonas Lemeževyčia išgelbėjo macytajį nog velnio. LPK 3350.–LMD I 888(6) [BLLS 678]. Užrašytojo pastaba prieš kūrinį: Tikras atsitikimas iš praėjusio šimtmečio. O po kūrinio: Tas atsitikimas, sako, buvęs aptaršytas iatviškuos iaikraščiuos 1649.\n\nk u n i n g ą – macytajj.\n\nE1 k i š k i ų – išn. Eikiškiai vadinas dvaras, ten pirmiau ir dabar gyvena macytajis.\n\nJ u r y – tuo vardu ponas.\n\n1 i e c s tu – nu, Jurgi, dėk tu.",
         "metadata_pdf_pages": [
           349,
           350
@@ -5476,7 +5527,9 @@
         ],
         "earlier_publications_as_printed_ocr": [
           "[BLLS 678]"
-        ]
+        ],
+        "metadata_note_ocr_original": "112. Kaip Žagarės Naujosios klebonas Lemeževyčla išgelbėjo macytajį nog velnio. LPK 3350.–LMD I 888(6) [BLLS 678]. Užrašytojo pastaba prieš kūrinį: Tikras atsitikimas iš praėjusio šimtmečio. O po kūrinio: Tas atsitikimas, sako, buvęs aptaršytas iatviškuos iaikraščiuos 1649.\n\nk u n i n g ą – macytajj.\n\nE1 k i š k i ų – išn. Eikiškiai vadinas dvaras, ten pirmiau ir dabar gyvena macytajis.\n\nJ u r y – tuo vardu ponas.\n\n1 i e c s tu – nu, Jurgi, dėk tu.",
+        "source_note_title_lt": "Kaip Žagarės Naujosios klebonas Lemeževyčia išgelbėjo macytajį nog velnio"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -5610,7 +5663,8 @@
         "type_references_as_printed_ocr": [
           "LPK 3642"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Iškasti velnio pinigai]"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -5740,7 +5794,8 @@
         ],
         "earlier_publications_as_printed_ocr": [
           "[ŠLSA 463]"
-        ]
+        ],
+        "source_note_title_lt": "Drugys"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -5855,7 +5910,8 @@
         "type_references_as_printed_ocr": [
           "LPK 3690, Sim O 201"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "Slėgutis"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -5970,7 +6026,8 @@
         "type_references_as_printed_ocr": [
           "LPK 3494, Chr 7080, Krz 7080, Sim O 21"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "Maras"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -6086,7 +6143,8 @@
         "type_references_as_printed_ocr": [
           "LPK 3494, Chr 7080, Krz 7080, Sim O 21"
         ],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "Kolera"
       },
       "demo_selected": false,
       "genre_assessment": {
@@ -6196,7 +6254,8 @@
         "validation": "Automatically extracted from the printed apparatus with collection-context review; Lithuanian specialist review and proper-name proofreading pending.",
         "extraction_corrections": [],
         "type_references_as_printed_ocr": [],
-        "earlier_publications_as_printed_ocr": []
+        "earlier_publications_as_printed_ocr": [],
+        "source_note_title_lt": "[Dėkingi vilkai]"
       },
       "demo_selected": false,
       "genre_assessment": {

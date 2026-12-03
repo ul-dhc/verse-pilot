@@ -1,8 +1,9 @@
 """Build the Lithuanian checker assets from the locally audited dataset and scans."""
-import json,shutil
+import json,shutil,runpy
 from pathlib import Path
 from PIL import Image
 R=Path(__file__).resolve().parents[1];S=R.parent/'research/data-access/laumiu-dovanos-dataset-2026-12-01'
+runpy.run_path(str(R/'scripts/normalize_source_note_titles.py'),run_name='__main__')
 d=json.loads((S/'data/dataset-initial.json').read_text().replace(chr(8212),chr(8211)));anchors=json.loads((S/'evidence/heading-alignment.json').read_text())['anchors'];out=[]
 for a in d['records']:
  n=a['sequence'];start=anchors[str(n)];end=anchors.get(str(n+1));scans=[]
