@@ -126,6 +126,15 @@
         "recording_date_scope": "1902 is the catalogue recording year for the collection; a precise date for this item has not been established.",
         "recording_place_scope": "Collection locations Mockava and Skėmiai cannot be assigned to this item from the available catalogue description.",
         "inspection": "Complete selected story boundaries visually inspected; working transcription, not a fully proofread diplomatic edition."
+      },
+      "reading_confidence": {
+        "estimated_percent": 85,
+        "band": "higher",
+        "assessment_date": "2026-12-03",
+        "method": "Subjective AI editorial assessment after visual comparison of each existing transcription with all its source images on 2026-12-03. Rounded to five percentage points. Factors: legibility, unresolved or doubtful word readings, dialect and historical-spelling ambiguity. Not a calibrated probability or measured character/word accuracy; no independent Lithuanian specialist benchmark.",
+        "basis": "Clear large handwriting and complete story; dialect spellings, fine diacritics and two uncertain lexical readings reduce confidence.",
+        "scope": "Confidence in the current reading transcription, allowing its documented orthographic simplifications; not confidence in the truth of the narrated event.",
+        "assessed_by": "AI visual review (Codex)"
       }
     },
     {
@@ -209,6 +218,15 @@
         "recording_date_scope": "Recording date unknown. The catalogue’s 1930 inventory date is not used as a recording year.",
         "recording_place_scope": "Catalogue recording locality is allocated to items 1–16 and also appears in the pupil’s signature; it is not automatically the location of the narrated encounter.",
         "inspection": "Complete selected story boundaries visually inspected; working transcription, not a fully proofread diplomatic edition."
+      },
+      "reading_confidence": {
+        "estimated_percent": 80,
+        "band": "moderate",
+        "assessment_date": "2026-12-03",
+        "method": "Subjective AI editorial assessment after visual comparison of each existing transcription with all its source images on 2026-12-03. Rounded to five percentage points. Factors: legibility, unresolved or doubtful word readings, dialect and historical-spelling ambiguity. Not a calibrated probability or measured character/word accuracy; no independent Lithuanian specialist benchmark.",
+        "basis": "Clear school handwriting, but the current reading appears to differ in some clause wording and the return-home passage. One sniffing verb remains uncertain.",
+        "scope": "Confidence in the current reading transcription, allowing its documented orthographic simplifications; not confidence in the truth of the narrated event.",
+        "assessed_by": "AI visual review (Codex)"
       }
     },
     {
@@ -294,6 +312,15 @@
         "recording_date_scope": "1885 dates the collection; exact dates of the individual items are not supplied.",
         "recording_place_scope": "Sargūnai is the collection locality. Narrative event locations are not inferred from it.",
         "inspection": "Complete selected story boundaries visually inspected; working transcription, not a fully proofread diplomatic edition."
+      },
+      "reading_confidence": {
+        "estimated_percent": 80,
+        "band": "moderate",
+        "assessment_date": "2026-12-03",
+        "method": "Subjective AI editorial assessment after visual comparison of each existing transcription with all its source images on 2026-12-03. Rounded to five percentage points. Factors: legibility, unresolved or doubtful word readings, dialect and historical-spelling ambiguity. Not a calibrated probability or measured character/word accuracy; no independent Lithuanian specialist benchmark.",
+        "basis": "Most of the short account is legible; several game-related words and the disappearance clause remain doubtful.",
+        "scope": "Confidence in the current reading transcription, allowing its documented orthographic simplifications; not confidence in the truth of the narrated event.",
+        "assessed_by": "AI visual review (Codex)"
       }
     },
     {
@@ -393,6 +420,15 @@
         "printed_page": 36,
         "pdf_page": 34,
         "note": "Published counterpart identified in earlier audit. Used as a comparison pointer, not as the transcription source."
+      },
+      "reading_confidence": {
+        "estimated_percent": 80,
+        "band": "moderate",
+        "assessment_date": "2026-12-03",
+        "method": "Subjective AI editorial assessment after visual comparison of each existing transcription with all its source images on 2026-12-03. Rounded to five percentage points. Factors: legibility, unresolved or doubtful word readings, dialect and historical-spelling ambiguity. Not a calibrated probability or measured character/word accuracy; no independent Lithuanian specialist benchmark.",
+        "basis": "The story is legible across both images, but the moonlight/cloud phrase and several unbracketed forms in the current transcription are doubtful.",
+        "scope": "Confidence in the current reading transcription, allowing its documented orthographic simplifications; not confidence in the truth of the narrated event.",
+        "assessed_by": "AI visual review (Codex)"
       }
     },
     {
@@ -483,6 +519,15 @@
         "recording_date_scope": "1885 dates the collection; exact dates of the individual items are not supplied.",
         "recording_place_scope": "Sargūnai is the collection locality. Narrative event locations are not inferred from it.",
         "inspection": "Complete selected story boundaries visually inspected; working transcription, not a fully proofread diplomatic edition."
+      },
+      "reading_confidence": {
+        "estimated_percent": 80,
+        "band": "moderate",
+        "assessment_date": "2026-12-03",
+        "method": "Subjective AI editorial assessment after visual comparison of each existing transcription with all its source images on 2026-12-03. Rounded to five percentage points. Factors: legibility, unresolved or doubtful word readings, dialect and historical-spelling ambiguity. Not a calibrated probability or measured character/word accuracy; no independent Lithuanian specialist benchmark.",
+        "basis": "Clear narrative sequence, with doubtful words in the errand, woodland and greeting passages; some current word readings differ from the visible hand.",
+        "scope": "Confidence in the current reading transcription, allowing its documented orthographic simplifications; not confidence in the truth of the narrated event.",
+        "assessed_by": "AI visual review (Codex)"
       }
     },
     {
@@ -585,6 +630,15 @@
         "recording_date_scope": "1885 dates the collection; exact dates of the individual items are not supplied.",
         "recording_place_scope": "Sargūnai is the collection locality. Narrative event locations are not inferred from it.",
         "inspection": "Complete selected story boundaries visually inspected; working transcription, not a fully proofread diplomatic edition."
+      },
+      "reading_confidence": {
+        "estimated_percent": 85,
+        "band": "higher",
+        "assessment_date": "2026-12-03",
+        "method": "Subjective AI editorial assessment after visual comparison of each existing transcription with all its source images on 2026-12-03. Rounded to five percentage points. Factors: legibility, unresolved or doubtful word readings, dialect and historical-spelling ambiguity. Not a calibrated probability or measured character/word accuracy; no independent Lithuanian specialist benchmark.",
+        "basis": "Complete three-image account with mostly readable handwriting; locality, wagon-team wording and dialect forms need checking.",
+        "scope": "Confidence in the current reading transcription, allowing its documented orthographic simplifications; not confidence in the truth of the narrated event.",
+        "assessed_by": "AI visual review (Codex)"
       }
     },
     {
@@ -689,6 +743,15 @@
         "recording_date_scope": "1885 dates the collection; exact dates of the individual items are not supplied.",
         "recording_place_scope": "Sargūnai is the collection locality. Narrative event locations are not inferred from it.",
         "inspection": "Complete selected story boundaries visually inspected; working transcription, not a fully proofread diplomatic edition."
+      },
+      "reading_confidence": {
+        "estimated_percent": 80,
+        "band": "moderate",
+        "assessment_date": "2026-12-03",
+        "method": "Subjective AI editorial assessment after visual comparison of each existing transcription with all its source images on 2026-12-03. Rounded to five percentage points. Factors: legibility, unresolved or doubtful word readings, dialect and historical-spelling ambiguity. Not a calibrated probability or measured character/word accuracy; no independent Lithuanian specialist benchmark.",
+        "basis": "Complete three-image account; several nouns and the final recovery/illness passage have doubtful word readings and crossed-out text.",
+        "scope": "Confidence in the current reading transcription, allowing its documented orthographic simplifications; not confidence in the truth of the narrated event.",
+        "assessed_by": "AI visual review (Codex)"
       }
     },
     {
@@ -781,6 +844,15 @@
         "recording_date_scope": "1885 dates the collection; exact dates of the individual items are not supplied.",
         "recording_place_scope": "Sargūnai is the collection locality. Narrative event locations are not inferred from it.",
         "inspection": "Complete selected story boundaries visually inspected; working transcription, not a fully proofread diplomatic edition."
+      },
+      "reading_confidence": {
+        "estimated_percent": 70,
+        "band": "lower",
+        "assessment_date": "2026-12-03",
+        "method": "Subjective AI editorial assessment after visual comparison of each existing transcription with all its source images on 2026-12-03. Rounded to five percentage points. Factors: legibility, unresolved or doubtful word readings, dialect and historical-spelling ambiguity. Not a calibrated probability or measured character/word accuracy; no independent Lithuanian specialist benchmark.",
+        "basis": "The narrative is legible overall, but the repeated branch/wood noun is central to the episode and is not securely read; overwriting adds uncertainty.",
+        "scope": "Confidence in the current reading transcription, allowing its documented orthographic simplifications; not confidence in the truth of the narrated event.",
+        "assessed_by": "AI visual review (Codex)"
       }
     },
     {
@@ -872,6 +944,15 @@
         "recording_date_scope": "1885 dates the collection; exact dates of the individual items are not supplied.",
         "recording_place_scope": "Sargūnai is the collection locality. Narrative event locations are not inferred from it.",
         "inspection": "Complete selected story boundaries visually inspected; working transcription, not a fully proofread diplomatic edition."
+      },
+      "reading_confidence": {
+        "estimated_percent": 85,
+        "band": "higher",
+        "assessment_date": "2026-12-03",
+        "method": "Subjective AI editorial assessment after visual comparison of each existing transcription with all its source images on 2026-12-03. Rounded to five percentage points. Factors: legibility, unresolved or doubtful word readings, dialect and historical-spelling ambiguity. Not a calibrated probability or measured character/word accuracy; no independent Lithuanian specialist benchmark.",
+        "basis": "The two-image narrative is largely readable; the address term, participles and several inflections remain uncertain.",
+        "scope": "Confidence in the current reading transcription, allowing its documented orthographic simplifications; not confidence in the truth of the narrated event.",
+        "assessed_by": "AI visual review (Codex)"
       }
     },
     {
@@ -972,6 +1053,15 @@
         "recording_date_scope": "1885 dates the collection; exact dates of the individual items are not supplied.",
         "recording_place_scope": "Sargūnai is the collection locality. Narrative event locations are not inferred from it.",
         "inspection": "Complete selected story boundaries visually inspected; working transcription, not a fully proofread diplomatic edition."
+      },
+      "reading_confidence": {
+        "estimated_percent": 85,
+        "band": "higher",
+        "assessment_date": "2026-12-03",
+        "method": "Subjective AI editorial assessment after visual comparison of each existing transcription with all its source images on 2026-12-03. Rounded to five percentage points. Factors: legibility, unresolved or doubtful word readings, dialect and historical-spelling ambiguity. Not a calibrated probability or measured character/word accuracy; no independent Lithuanian specialist benchmark.",
+        "basis": "The three-image narrative is largely readable; the religious designation and the closing warning contain uncertain lexical readings.",
+        "scope": "Confidence in the current reading transcription, allowing its documented orthographic simplifications; not confidence in the truth of the narrated event.",
+        "assessed_by": "AI visual review (Codex)"
       }
     }
   ]

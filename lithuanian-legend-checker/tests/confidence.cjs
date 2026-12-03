@@ -1,0 +1,34 @@
+const {chromium}=require('/Users/sanitareinsone/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const assert=require('node:assert/strict');
+(async()=>{
+ const browser=await chromium.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',headless:true});
+ const page=await browser.newPage({viewport:{width:1500,height:1100}}),errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(process.env.CHECKER_URL||'http://127.0.0.1:8796/lithuanian-legend-checker/');
+ await page.fill('#accessPassword','laumes2027');await page.locator('#accessForm button').click();
+ await page.selectOption('#sourceTypeFilter','manuscript');
+ assert.equal(await page.locator('.reading-confidence').count(),10);
+ assert.equal(await page.locator('.confidence-lower').count(),1);
+ assert.equal(await page.locator('.confidence-higher').count(),4);
+ const text=await page.locator('#cardList').innerText();
+ for(const phrase of ['Transcription policy and readings to check','Provisional form:','Preparation:'])assert.ok(!text.includes(phrase));
+ const colours=await page.locator('.reading-confidence').evaluateAll(es=>es.map(e=>getComputedStyle(e).color));assert.equal(new Set(colours).size,3);
+ const data=await page.evaluate(()=>window.LT_MANUSCRIPTS.records);
+ assert.ok(data.every(a=>a.reading_confidence.method.includes('Not a calibrated probability')));
+ assert.ok(data.every(a=>a.transcription_notes.uncertain_readings.length>0));
+ await page.locator('.card').first().evaluate(e=>e.scrollIntoView({block:'start'}));
+ await page.screenshot({path:'/tmp/lt-confidence-desktop.png'});
+ await page.locator('#themeToggle').click();await page.waitForTimeout(300);
+ await page.locator('.reading-confidence').first().scrollIntoViewIfNeeded();
+ await page.screenshot({path:'/tmp/lt-confidence-dark.png'});
+ await page.setViewportSize({width:390,height:844});
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+ await page.locator('.reading-confidence').first().scrollIntoViewIfNeeded();await page.screenshot({path:'/tmp/lt-confidence-mobile.png'});
+ await page.selectOption('#sourceTypeFilter','all');
+ const targets=await page.evaluate(()=>window.LT_DATASET.records.filter(a=>['Bulvių kapliuotoja','Laumės ir kūdikis'].includes(a.title_lt)).map(a=>a.id));
+ assert.ok(targets.length>=2);
+ for(const id of targets){await page.fill('#searchInput',id);const s=await page.locator('.metadata-note').innerText();assert.ok(!s.includes('kapl i uotoj a')&&!s.includes('kūdi.kis'));assert.ok(!(await page.locator('#cardList').innerText()).includes('Preparation:'));}
+ await page.locator('#sourcesButton').click();assert.match(await page.locator('#sourcesContent').innerText(),/not measured word accuracy/);
+ assert.deepEqual(errors,[]);await browser.close();
+ console.log('PASS: all 10 confidence estimates; 3 labelled colour bands; removed policy/form/preparation notes; retained uncertainty data; corrected source-note words; Sources method; dark/mobile layouts.');
+})().catch(e=>{console.error(e);process.exit(1)});
