@@ -20,6 +20,8 @@ const assert=require('node:assert/strict');
   else assert.ok(order.text.x<order.scans.x,id+' text in leading desktop column');
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
  }
+ await page.locator('#nextPage').click();
+ const titleBox=await page.locator('.record-title').first().boundingBox(),toolbarBox=await page.locator('.toolbar').boundingBox();assert.ok(titleBox.y>=toolbarBox.y+toolbarBox.height,'Pagination keeps the title below the toolbar');
  await check('LD1979_0008',false);
  await page.locator('.card').evaluate(e=>e.scrollIntoView({block:'start'}));await page.screenshot({path:'/tmp/lt-reading-first-desktop.png'});
  await check('SLSP1985_0003',false);await check('LMDI978_0003',false);

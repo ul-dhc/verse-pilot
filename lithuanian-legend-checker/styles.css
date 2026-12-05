@@ -296,4 +296,4 @@ html.access-locked{overflow:hidden}
 
 .record-heading{padding:22px 22px 15px}.record-heading .record-title{margin:0}.record-metadata{border-top:1px solid var(--border);border-bottom:0}.metadata-heading{font-size:16px;line-height:1.4;margin:0 0 16px;color:var(--text-2)}@media(max-width:760px){.record-heading{padding:18px 16px 12px}}
 
-.card{scroll-margin-top:86px}@media(max-width:760px){.card{scroll-margin-top:16px}}
+.card,#cardList{scroll-margin-top:86px}@media(max-width:760px){.card,#cardList{scroll-margin-top:16px}}
