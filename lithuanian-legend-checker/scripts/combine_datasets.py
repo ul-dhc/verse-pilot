@@ -5,8 +5,9 @@ R=Path(__file__).resolve().parents[1]
 book=json.loads((R/'data/dataset-initial.json').read_text())
 manuscripts=json.loads((R/'data/manuscripts.json').read_text())
 books=[book]
-extra=R/'data/slsp1985.json'
-if extra.exists():books.append(json.loads(extra.read_text()))
+extras=[R/'data/slsp1985.json',R/'data/bdz2003.json']
+for extra in extras:
+ if extra.exists():books.append(json.loads(extra.read_text()))
 records=[dict(a,source_type='published') for a in book['records']]+manuscripts['records']
 for b in books[1:]:records.extend(b['records'])
 assert len({a['id'] for a in records})==len(records)
@@ -22,5 +23,6 @@ def export(path,items):
    row.update(reading_confidence_percent=a.get('reading_confidence',{}).get('estimated_percent'),reading_confidence_band=a.get('reading_confidence',{}).get('band'),reading_confidence_method=a.get('reading_confidence',{}).get('method'),reading_confidence_basis=a.get('reading_confidence',{}).get('basis'))
    w.writerow({k:json.dumps(v,ensure_ascii=False) if isinstance(v,(list,dict)) else v for k,v in row.items()})
 export(R/'data/dataset-combined.csv',records)
-if extra.exists():export(R/'data/slsp1985.csv',books[1]['records'])
+for extra in extras:
+ if extra.exists():export(extra.with_suffix('.csv'),json.loads(extra.read_text())['records'])
 print('Combined export:',len(records),'source records.')

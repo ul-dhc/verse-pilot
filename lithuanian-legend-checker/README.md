@@ -91,3 +91,11 @@ Reading confidence is displayed as a small coloured dot beside the transcription
 ## Reading-first cards (2026-12-05)
 
 Cards start with the title and compact source numbering, followed by the narrative text. Source scans sit beside the text on desktop and below it on mobile or in grid view. The complete metadata section and metadata review controls follow the narrative/scans; review notes remain at the bottom. The DOM follows this reading order.
+
+## Balys selection, BDZ2003
+
+Added 50 selected narratives from Jonas Balys, *Dvasios ir žmonės* (1951), using the 2003 *Raštai*, IV reprint. The library now has 566 source witnesses: 556 published units from three books and 10 manuscripts. BDZ2003 suffixes preserve original item numbers, with gaps. The selection spans all 26 chapters; general belief-only entries and etiological legends are excluded. Fifty records are not a claim of fifty independent traditions.
+
+`data/bdz2003.json/.js/.csv` contains reflowed OCR drafts, structured source-attribution metadata, original full notes, archive references and PDF page links. The 58 source crops live in `images/bdz2003/`. All source notes and selected OCR disagreements were checked against scans; full Lithuanian specialist proofreading remains pending. Source-locality labels avoid claiming an independently verified recording site. Missing metadata stays missing. The 2003 edition year, original 1951 publication and recording dates are distinct. LTA and LŽV are explained in Sources without automatic conversion to LTR.
+
+Preparation evidence and the builder are in `../../research/data-access/balys-dvasios-dataset-2026-12-05/` in the parent VERSE workspace (outside this web checkout). Rebuild all exports with `python3 scripts/combine_datasets.py`; both additional book CSVs are generated automatically. Existing record contents, IDs and local review-storage keys are preserved.
