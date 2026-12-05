@@ -87,3 +87,7 @@ All 506 published source-note headings were compared with the card titles. Lette
 `scripts/normalize_source_note_titles.py` applies the heading normalization, updates browser derivatives, preserves the rest of each source note and rebuilds combined exports. The asset preparer invokes it before rebuilding; the SLSP1985 builder invokes it after exporting. The retained workspace audit is `research/data-access/source-note-title-audit-2026-12-03.json`. This heading audit does not mean that all other source-note wording has been proofread.
 
 Reading confidence is displayed as a small coloured dot beside the transcription label. Hover or keyboard focus exposes its accessible label; clicking opens the percentage and basis. Boundary comments above manuscript images are no longer rendered; provenance remains in the dataset.
+
+## Reading-first cards (2026-12-05)
+
+Cards start with the title and compact source numbering, followed by the narrative text. Source scans sit beside the text on desktop and below it on mobile or in grid view. The complete metadata section and metadata review controls follow the narrative/scans; review notes remain at the bottom. The DOM follows this reading order.
